@@ -1,0 +1,736 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AURENZA - Learn Without Limits">
+    <title>AURENZA | Learn Without Limits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="site-header">
+    <nav class="navbar">
+
+        <a href="#home" class="logo">AURENZA<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" type="button"
+            aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#courses" class="nav-link">Courses</a></li>
+            <li><a href="#materials" class="nav-link">Materials</a></li>
+            <li><a href="#dashboard" class="nav-link" id="dashboardNav">Dashboard</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#fields" class="nav-link">Explore Fields</a></li>
+            <li><a href="#benefits" class="nav-link">Benefits</a></li>
+            <li><a href="#learning" class="nav-link">My Learning</a></li>
+            <li><a href="#achievements" class="nav-link">Achievements</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="account-actions">
+            <button class="account-btn" id="loginOpen" type="button">Log In</button>
+            <span class="user-greeting" id="userGreeting" hidden></span>
+            <button class="account-btn logout-btn" id="logoutBtn" type="button" hidden>Log Out</button>
+        </div>
+
+    </nav>
+</header>
+
+
+<main>
+
+<!-- ================= HOME ================= -->
+
+<section id="home" class="page-section active">
+
+    <div class="home-main">
+
+        <div class="home-content">
+            <span class="eyebrow">WELCOME TO AURENZA</span>
+
+            <h1>
+                Learn Today.<br>
+                <span>Lead Tomorrow.</span>
+            </h1>
+
+            <p>
+                Discover your potential, develop new skills,
+                and build your future with a learning experience
+                designed to inspire you.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#courses" class="btn-primary">Explore Courses</a>
+                <a href="#fields" class="btn-outline">Discover Fields</a>
+            </div>
+        </div>
+
+        <div class="home-image-area">
+            <img src="images/home.jpg" alt="AURENZA learning experience" width="300">
+
+            <div class="floating-card">
+                <strong>Learn & Grow</strong>
+                <span>Your future starts here.</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="home-stats">
+
+        <div class="stat-card">
+            <h2>20+</h2>
+            <p>Learning Courses</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>08</h2>
+            <p>Study Fields</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>24/7</h2>
+            <p>Learning Access</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>∞</h2>
+            <p>New Possibilities</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COURSES ================= -->
+
+<section id="courses" class="page-section">
+
+    <div class="section-heading">
+        <span>START YOUR JOURNEY</span>
+        <h2>Explore Our Courses</h2>
+        <p>Choose your course and start building your knowledge.</p>
+    </div>
+
+    <div class="cards-grid">
+
+        <article class="course-card">
+            <img src="images/programming.jpg" alt="Programming">
+
+            <div class="card-content">
+                <span class="tag">Technology</span>
+                <h3>Programming</h3>
+                <p>Learn coding fundamentals and create digital projects.</p>
+                <a href="https://www.youtube.com/results?search_query=programming+for+beginners"
+                    target="_blank" rel="noopener" class="card-link">
+                    Explore Course →
+                </a>
+            </div>
+        </article>
+
+        <article class="course-card">
+            <img src="images/physics.jpg" alt="Physics">
+
+            <div class="card-content">
+                <span class="tag">Science</span>
+                <h3>Physics</h3>
+                <p>Understand energy, motion, forces and the physical world.</p>
+                <a href="https://www.youtube.com/results?search_query=physics+lessons"
+                    target="_blank" rel="noopener" class="card-link">
+                    Explore Course →
+                </a>
+            </div>
+        </article>
+
+        <article class="course-card">
+            <img src="images/math.jpg" alt="Mathematics">
+
+            <div class="card-content">
+                <span class="tag">Science</span>
+                <h3>Mathematics</h3>
+                <p>Improve your problem-solving and logical thinking.</p>
+                <a href="https://www.youtube.com/results?search_query=mathematics+lessons"
+                    target="_blank" rel="noopener" class="card-link">
+                    Explore Course →
+                </a>
+            </div>
+        </article>
+
+        <article class="course-card">
+            <img src="images/design.jpg" alt="Graphic Design">
+
+            <div class="card-content">
+                <span class="tag">Creative</span>
+                <h3>Graphic Design</h3>
+                <p>Turn creative ideas into beautiful visual designs.</p>
+                <a href="https://www.youtube.com/results?search_query=graphic+design+for+beginners"
+                    target="_blank" rel="noopener" class="card-link">
+                    Explore Course →
+                </a>
+            </div>
+        </article>
+
+        <article class="course-card">
+            <img src="images/english.jpg" alt="English">
+
+            <div class="card-content">
+                <span class="tag">Language</span>
+                <h3>English</h3>
+                <p>Develop your speaking, reading and writing skills.</p>
+                <a href="https://www.youtube.com/results?search_query=english+lessons+for+beginners"
+                    target="_blank" rel="noopener" class="card-link">
+                    Explore Course →
+                </a>
+            </div>
+        </article>
+
+        <article class="course-card">
+            <img src="images/ai.jpg" alt="Artificial Intelligence">
+
+            <div class="card-content">
+                <span class="tag">Technology</span>
+                <h3>Artificial Intelligence</h3>
+                <p>Discover AI concepts and modern technologies.</p>
+                <a href="https://www.youtube.com/results?search_query=artificial+intelligence+for+beginners"
+                    target="_blank" rel="noopener" class="card-link">
+                    Explore Course →
+                </a>
+            </div>
+        </article>
+
+    </div>
+
+
+    <!-- VIDEO LESSONS -->
+
+    <div class="video-section">
+
+        <div class="section-heading">
+            <span>WATCH AND LEARN</span>
+            <h2>Video Lessons</h2>
+            <p>Learn new skills through educational videos.</p>
+        </div>
+
+        <div class="video-grid">
+
+            <article class="video-card">
+                <div class="video-frame">
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/UB1O30fR-EE"
+                        title="HTML tutorial"
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="video-info">
+                    <h3>HTML Crash Course</h3>
+                    <p>Learn the basics of creating web pages.</p>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <div class="video-frame">
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/yfoY53QXEnI"
+                        title="CSS tutorial"
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="video-info">
+                    <h3>CSS Crash Course</h3>
+                    <p>Learn how to style and design websites.</p>
+                </div>
+            </article>
+
+            <article class="video-card">
+                <div class="video-frame">
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/hdI2bqOjy3c"
+                        title="JavaScript tutorial"
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <h3>JavaScript Crash Course</h3>
+                    <p>Learn how to make websites interactive.</p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ================= MATERIALS ================= -->
+<section id="materials" class="page-section">
+    <div class="section-heading">
+        <span>YOUR STUDY RESOURCES</span>
+        <h2>Learning Materials</h2>
+        <p>Explore helpful references and learning resources for your subjects.</p>
+    </div>
+    <div class="materials-grid">
+        <article class="material-card"><span class="material-icon">⌨</span><div><span class="tag">Programming</span><h3>Programming — Unit 9</h3><p>Responsive Web Design &amp; Modern User Interfaces. Grade 2 — First Semester 2026–2027.</p><a class="card-link" href="materials/Programming_Unit_9_Responsive_Web_Design.pdf" target="_blank" rel="noopener">Open PDF →</a><a class="card-link" href="materials/Programming_Unit_9_Responsive_Web_Design.pdf" download>Download PDF ↓</a></div></article>
+        <article class="material-card"><span class="material-icon">∑</span><div><span class="tag">Mathematics</span><h3>Math Student Guide</h3><p>Second-year Secondary — First Term 2023. Includes Linear Algebra and Trigonometry.</p><a class="card-link" href="materials/Math_Student_Guide_Grade_2_Secondary_First_Term_2023.pdf" target="_blank" rel="noopener">Open PDF →</a><a class="card-link" href="materials/Math_Student_Guide_Grade_2_Secondary_First_Term_2023.pdf" download>Download PDF ↓</a></div></article>
+        <article class="material-card"><span class="material-icon">⚛</span><div><span class="tag">Physics</span><h3>Advanced Physics — Grade 2</h3><p>Physics study guide for second-year secondary students.</p><a class="card-link" href="materials/Advanced_Physics_Grade_2.pdf" target="_blank" rel="noopener">Open PDF →</a><a class="card-link" href="materials/Advanced_Physics_Grade_2.pdf" download>Download PDF ↓</a></div></article>
+        <article class="material-card"><span class="material-icon">文</span><div><span class="tag">English</span><h3>English — Grade 2</h3><p>Second-year Secondary — First Term. Gem English study book.</p><a class="card-link" href="materials/English_Grade_2_Secondary_Term_1.pdf" target="_blank" rel="noopener">Open PDF →</a><a class="card-link" href="materials/English_Grade_2_Secondary_Term_1.pdf" download>Download PDF ↓</a></div></article>
+        <article class="material-card"><span class="material-icon">ع</span><div><span class="tag">Arabic</span><h3>Arabic — Grade 2</h3><p>Arabic language study book for second-year secondary technical education — 2024.</p><a class="card-link" href="materials/Arabic_Grade_2_Secondary_2024.pdf" target="_blank" rel="noopener">Open PDF →</a><a class="card-link" href="materials/Arabic_Grade_2_Secondary_2024.pdf" download>Download PDF ↓</a></div></article>
+        <article class="material-card"><span class="material-icon">🌍</span><div><span class="tag">Social Studies</span><h3>Social Studies — Grade 2</h3><p>Egypt: The Land and Civilization. Second-year Applied Technology Schools — First Term 2026–2027.</p><a class="card-link" href="materials/Social_Studies_Grade_2_First_Term_2026_2027.pdf" target="_blank" rel="noopener">Open PDF →</a><a class="card-link" href="materials/Social_Studies_Grade_2_First_Term_2026_2027.pdf" download>Download PDF ↓</a></div></article>
+        <article class="material-card"><span class="material-icon">📡</span><div><span class="tag">Communications</span><h3>Communications — Grade 2</h3><p>Communications study material for second-year students.</p><a class="card-link" href="materials/Communications_Grade_2.pdf" target="_blank" rel="noopener">Open PDF →</a><a class="card-link" href="materials/Communications_Grade_2.pdf" download>Download PDF ↓</a></div></article>
+        <article class="material-card"><span class="material-icon">🌐</span><div><span class="tag">Technology</span><h3>Computer Networks</h3><p>Explore beginner-friendly computer networking lessons and learning resources.</p><a class="card-link" href="https://www.netacad.com/courses/networking-basics" target="_blank" rel="noopener">Open Resources →</a></div></article>
+        <article class="material-card"><span class="material-icon">✦</span><div><span class="tag">Creative</span><h3>Graphic Design</h3><p>Learn design basics, colors, layout and visual ideas.</p><a class="card-link" href="https://www.canva.com/designschool/" target="_blank" rel="noopener">Open Resources →</a></div></article>
+        <article class="material-card"><span class="material-icon">AI</span><div><span class="tag">Technology</span><h3>Artificial Intelligence</h3><p>Discover beginner-friendly AI concepts and tools.</p><a class="card-link" href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener">Open Resources →</a></div></article>
+    </div>
+</section>
+
+<!-- ================= STUDENT DASHBOARD ================= -->
+<section id="dashboard" class="page-section">
+    <div class="section-heading">
+        <span>YOUR PERSONAL SPACE</span>
+        <h2>Student Dashboard</h2>
+        <p>Welcome to your learning space. Keep your goals moving forward.</p>
+    </div>
+    <div class="dashboard-welcome">
+        <div><span class="tag">MY AURENZA</span><h2 id="dashboardWelcome">Welcome, Student!</h2><p>Your learning journey starts here.</p></div>
+        <div class="dashboard-mark">A.</div>
+    </div>
+    <div class="dashboard-stats">
+        <div class="dashboard-stat"><span>📚</span><strong>6</strong><p>Available Courses</p></div>
+        <div class="dashboard-stat"><span>📖</span><strong>10</strong><p>Study Materials</p></div>
+        <div class="dashboard-stat"><span>🏆</span><strong>4</strong><p>Achievements</p></div>
+    </div>
+    <div class="dashboard-shortcuts">
+        <a href="#courses" class="btn-primary">Explore Courses</a>
+        <a href="#materials" class="btn-outline">View Materials</a>
+        <a href="#learning" class="btn-outline">My Progress</a>
+    </div>
+    <p class="dashboard-note">Your dashboard is a demo area. Course counts and progress are sample project data.</p>
+</section>
+
+<!-- ================= GALLERY ================= -->
+
+<section id="gallery" class="page-section">
+
+    <div class="section-heading">
+        <span>OUR LEARNING WORLD</span>
+        <h2>Learning Gallery</h2>
+        <p>A glimpse into creativity, learning and discovery.</p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img src="images/gallery.jpg" alt="Learning environment">
+            <div class="gallery-caption">
+                <h3>Learning Together</h3>
+                <p>Grow through knowledge.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/programming.jpg" alt="Programming">
+            <div class="gallery-caption">
+                <h3>Technology</h3>
+                <p>Build your digital future.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/design.jpg" alt="Creative design">
+            <div class="gallery-caption">
+                <h3>Creativity</h3>
+                <p>Turn ideas into reality.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/ai.jpg" alt="Artificial intelligence">
+            <div class="gallery-caption">
+                <h3>Innovation</h3>
+                <p>Discover what's possible.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= EXPLORE FIELDS ================= -->
+
+<section id="fields" class="page-section">
+
+    <div class="section-heading">
+        <span>FIND YOUR PATH</span>
+        <h2>Explore Fields</h2>
+        <p>Discover the field that matches your interests.</p>
+    </div>
+
+    <input
+        type="search"
+        id="fieldSearch"
+        class="search-input"
+        placeholder="Search for a field..."
+        aria-label="Search fields">
+
+    <div class="fields-grid" id="fieldsGrid">
+
+        <article class="field-card">
+            <img src="images/programming.jpg" alt="Programming">
+            <div class="field-content">
+                <h3>Programming</h3>
+                <p>Build digital skills and create projects.</p>
+                <a href="#courses" class="small-btn">View Courses</a>
+            </div>
+        </article>
+
+        <article class="field-card">
+            <img src="images/physics.jpg" alt="Science">
+            <div class="field-content">
+                <h3>Science</h3>
+                <p>Explore scientific ideas and discoveries.</p>
+                <a href="#courses" class="small-btn">View Courses</a>
+            </div>
+        </article>
+
+        <article class="field-card">
+            <img src="images/math.jpg" alt="Mathematics">
+            <div class="field-content">
+                <h3>Mathematics</h3>
+                <p>Develop logical and analytical thinking.</p>
+                <a href="#courses" class="small-btn">View Courses</a>
+            </div>
+        </article>
+
+        <article class="field-card">
+            <img src="images/business.jpg" alt="Business">
+            <div class="field-content">
+                <h3>Business</h3>
+                <p>Learn business and professional skills.</p>
+                <a href="#courses" class="small-btn">View Courses</a>
+            </div>
+        </article>
+
+        <article class="field-card">
+            <img src="images/design.jpg" alt="Design">
+            <div class="field-content">
+                <h3>Creative Design</h3>
+                <p>Express your ideas through design.</p>
+                <a href="#courses" class="small-btn">View Courses</a>
+            </div>
+        </article>
+
+        <article class="field-card">
+            <img src="images/english.jpg" alt="Languages">
+            <div class="field-content">
+                <h3>Languages</h3>
+                <p>Improve communication skills.</p>
+                <a href="#courses" class="small-btn">View Courses</a>
+            </div>
+        </article>
+
+        <article class="field-card">
+            <img src="images/engineering.jpg" alt="Engineering">
+            <div class="field-content">
+                <h3>Engineering</h3>
+                <p>Explore technology and innovation.</p>
+                <a href="#courses" class="small-btn">View Courses</a>
+            </div>
+        </article>
+
+        <article class="field-card">
+            <img src="images/ai.jpg" alt="Artificial Intelligence">
+            <div class="field-content">
+                <h3>Artificial Intelligence</h3>
+                <p>Discover intelligent technologies.</p>
+                <a href="#courses" class="small-btn">View Courses</a>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BENEFITS ================= -->
+
+<section id="benefits" class="page-section">
+
+    <div class="section-heading">
+        <span>WHY AURENZA</span>
+        <h2>Benefits of Learning</h2>
+        <p>Everything you need for a better learning experience.</p>
+    </div>
+
+    <div class="benefits-grid">
+
+        <article class="benefit-card">
+            <span>✦</span>
+            <h3>Flexible Learning</h3>
+            <p>Learn at your own pace and choose your learning time.</p>
+        </article>
+
+        <article class="benefit-card">
+            <span>◎</span>
+            <h3>Useful Resources</h3>
+            <p>Access organized educational materials.</p>
+        </article>
+
+        <article class="benefit-card">
+            <span>✧</span>
+            <h3>Skill Development</h3>
+            <p>Build practical skills for your future.</p>
+        </article>
+
+        <article class="benefit-card">
+            <span>⌘</span>
+            <h3>Easy Access</h3>
+            <p>Find your learning resources in one place.</p>
+        </article>
+
+        <article class="benefit-card">
+            <span>◇</span>
+            <h3>Track Progress</h3>
+            <p>Follow your learning journey step by step.</p>
+        </article>
+
+        <article class="benefit-card">
+            <span>☆</span>
+            <h3>New Opportunities</h3>
+            <p>Discover new interests and possibilities.</p>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MY LEARNING ================= -->
+
+<section id="learning" class="page-section">
+
+    <div class="section-heading">
+        <span>YOUR JOURNEY</span>
+        <h2>My Learning</h2>
+        <p>Keep track of your learning progress.</p>
+    </div>
+
+    <div class="learning-panel">
+
+        <div class="learning-intro">
+            <h3>Keep Moving Forward</h3>
+            <p>Your learning progress overview</p>
+        </div>
+
+        <div class="learning-list">
+
+            <div class="learning-card">
+                <div class="progress-heading">
+                    <h3>Programming Basics</h3>
+                    <span>75%</span>
+                </div>
+                <div class="progress">
+                    <span style="width:75%"></span>
+                </div>
+                <p>Continue developing your coding skills.</p>
+            </div>
+
+            <div class="learning-card">
+                <div class="progress-heading">
+                    <h3>English Skills</h3>
+                    <span>50%</span>
+                </div>
+                <div class="progress">
+                    <span style="width:50%"></span>
+                </div>
+                <p>Keep improving your communication.</p>
+            </div>
+
+            <div class="learning-card">
+                <div class="progress-heading">
+                    <h3>Graphic Design</h3>
+                    <span>30%</span>
+                </div>
+                <div class="progress">
+                    <span style="width:30%"></span>
+                </div>
+                <p>Explore your creative abilities.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section id="achievements" class="page-section">
+
+    <div class="section-heading">
+        <span>CELEBRATE YOUR PROGRESS</span>
+        <h2>Achievements</h2>
+        <p>Every step forward is an achievement.</p>
+    </div>
+
+    <div class="achievements-grid">
+
+        <article class="achievement-card">
+            <span>🏆</span>
+            <h3>First Steps</h3>
+            <p>Start your learning journey.</p>
+        </article>
+
+        <article class="achievement-card">
+            <span>⭐</span>
+            <h3>Fast Learner</h3>
+            <p>Make progress in your courses.</p>
+        </article>
+
+        <article class="achievement-card">
+            <span>🎯</span>
+            <h3>Goal Getter</h3>
+            <p>Stay focused on your goals.</p>
+        </article>
+
+        <article class="achievement-card">
+            <span>💎</span>
+            <h3>Skill Builder</h3>
+            <p>Keep developing your skills.</p>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="page-section">
+
+    <div class="section-heading">
+        <span>GET IN TOUCH</span>
+        <h2>Contact Us</h2>
+        <p>Have a question? We would love to hear from you.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-image">
+            <img src="images/contact.jpg" alt="Contact AURENZA">
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+            <h3>Send Us a Message</h3>
+
+            <input
+                type="text"
+                id="contactName"
+                placeholder="Your Name"
+                required>
+
+            <input
+                type="email"
+                id="contactEmail"
+                placeholder="Your Email"
+                required>
+
+            <input
+                type="text"
+                id="contactSubject"
+                placeholder="Subject"
+                required>
+
+            <textarea
+                id="contactMessage"
+                rows="5"
+                placeholder="Write your message..."
+                required></textarea>
+
+            <button type="submit" class="btn-primary">
+                Send Message
+            </button>
+
+            <p id="formMessage" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <a href="#home" class="logo">AURENZA<span>.</span></a>
+
+    <p>Learn Without Limits. Build Your Future.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#materials">Materials</a>
+        <a href="#fields">Explore Fields</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 AURENZA. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- ================= LOGIN / SIGN UP MODAL ================= -->
+<div class="auth-overlay" id="authOverlay" hidden>
+    <div class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+        <button class="auth-close" id="authClose" type="button" aria-label="Close">×</button>
+        <a href="#home" class="logo">AURENZA<span>.</span></a>
+        <span class="auth-eyebrow">YOUR LEARNING JOURNEY</span>
+        <h2 id="authTitle">Welcome Back</h2>
+        <p id="authDescription">Log in to open your student dashboard.</p>
+        <form id="authForm">
+            <label id="nameLabel" for="authName" hidden>Full Name</label>
+            <input id="authName" type="text" placeholder="Full Name" autocomplete="name" hidden>
+            <label for="authEmail">Email Address</label>
+            <input id="authEmail" type="email" placeholder="Email Address" autocomplete="email" required>
+            <label for="authPassword">Password</label>
+            <input id="authPassword" type="password" placeholder="Password" autocomplete="current-password" minlength="4" required>
+            <button class="btn-primary auth-submit" id="authSubmit" type="submit">Log In</button>
+            <p class="auth-message" id="authMessage" aria-live="polite"></p>
+        </form>
+        <p class="auth-switch" id="authSwitchText">Don't have an account? <button type="button" id="switchAuth">Sign Up</button></p>
+        <p class="auth-demo-note">Demo login for this front-end project only. Do not use a real password.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
